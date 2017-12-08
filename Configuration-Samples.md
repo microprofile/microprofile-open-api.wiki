@@ -1,0 +1,1 @@
+# MP OpenAPI 1.0 Configuration Samples
