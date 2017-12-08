@@ -1,0 +1,1 @@
+# MP OpenAPI 1.0 Static File Samples
