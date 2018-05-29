@@ -1,5 +1,3 @@
-# OASFilter Samples
-
 This interface allows application developers to filter different parts of the OpenAPI model tree. A common scenario is to dynamically augment (update or remove) OpenAPI elements based on the environment that the application is currently in. 
 
 The registration of this filter is controlled by setting the key `mp.openapi.filter` using one of the configuration sources specified in MicroProfile Config. The value is the fully qualified name of the filter implementation, which needs to be visible to the application's classloader.
