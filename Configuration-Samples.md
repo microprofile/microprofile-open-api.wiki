@@ -1,4 +1,4 @@
-Vendors must support all the core configurations of this specification. Optionally, they may also support Vendor extensions that allow the configuration of framework-specific values for configurations that affect implementation behavior.
+Vendors must support all the core configurations of this specification. Optionally, they may also support [Vendor extensions](https://github.com/eclipse/microprofile-open-api/blob/master/spec/src/main/asciidoc/microprofile-openapi-spec.adoc#vendor-extensions) that allow the configuration of framework-specific values for configurations that affect implementation behavior.
 
 The following is a list of configuration values that every vendor must support. For convenience of vendors (and application developers using custom ConfigSources), the full list of supported configuration keys is available as constants in the [OASConfig](https://github.com/eclipse/microprofile-open-api/blob/master/api/src/main/java/org/eclipse/microprofile/openapi/OASConfig.java) class.
 
